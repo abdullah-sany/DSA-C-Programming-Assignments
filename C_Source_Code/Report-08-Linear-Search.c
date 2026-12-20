@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main(void) {
+int main(void)  {
     int a[100],n,k,i;
     printf("Size: ");
     if(scanf("%d",&n)!=1||n<1||n>100)return 1;
